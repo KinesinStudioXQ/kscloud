@@ -1,0 +1,27 @@
+# KinesinStudio 后端完整依赖
+# 项目已拆分为两个独立服务，请分别安装到各服务的虚拟环境
+
+# ===== 基础服务 (base-service) 依赖 =====
+# fastapi==0.109.0
+# uvicorn[standard]==0.27.0
+# python-multipart==0.0.6
+# anndata==0.9.2
+# aiofiles==23.2.1
+
+# ===== 绘图服务 (plot-service) 额外依赖 =====
+# scanpy==1.9.8
+# matplotlib==3.8.3
+# numpy==1.26.3
+# pandas==2.1.4
+
+# ===== 完整安装（用于开发）=====
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+scanpy==1.9.8
+anndata==0.9.2
+matplotlib==3.8.3
+numpy==1.26.3
+pandas==2.1.4
+aiofiles==23.2.1
+python-dotenv==1.0.0
